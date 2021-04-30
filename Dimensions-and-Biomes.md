@@ -1,5 +1,10 @@
 # Dimensions And Biomes
-### Negative-N Have A Lot of Biomes And Dimensions And In Every Update 1 or 2 Biomes And Dimensions Is Created!
+### Negative-N Have A Lot of Biomes And Dimensions!
+
+## How to travel a dimension in Negative-N?
+You will need 12 Diamond-N, Iron-N, Coal-N, Redstone or Redstone-N.
+
+## Dimensions
 
 Underworld/Overworld-N:
 
